@@ -33,10 +33,8 @@ Includes the following departments:
 - Dynamic routing using RIPv2  
 - DHCP for automatic IP assignment  
 - ACL for guest network restriction  
-- Centralized server services  
-
+- Centralized server services
 ---
-
 ## 👨‍💻 Authors
 Wardah Khalid & Kainat Akbar  
 BS Software Engineering – Computer Networks Lab
